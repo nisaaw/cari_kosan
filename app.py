@@ -106,14 +106,14 @@ st.sidebar.caption("Tip: Klik ⭐ di menu ulasan untuk kasih bintang.\n\nApp by 
 # ---------------------------
 # Header
 # ---------------------------
-st.markdown('<div class="title-hero">Kos Pribadi: nyaman, hemat, dan vibes anak kos ✨</div>', unsafe_allow_html=True)
-st.markdown('<div class="subtitle-hero">Lucu, keren, elegan—tanpa kaku. #BebasNgekos #DompetAman</div>', unsafe_allow_html=True)
+st.markdown('<div class="title-hero">Kos Pak Sudarto: nyaman, hemat, dan kos anti ribet, cocok buat anak mager ✨</div>', unsafe_allow_html=True)
+st.markdown('<div class="subtitle-hero">#CepaTanggap #Bersih #Aman #BebasNgekos #DompetAman</div>', unsafe_allow_html=True)
 
 colA, colB = st.columns([1.2, 1])
 with colA:
     st.write(
         "Di sini, tidur nyenyak itu standar, wifi kencang itu wajib, dan tetangga asik itu bonus.\n"
-        "Mau ngejar deadline, rebahan estetis, atau hybrid antara keduanya? Gaskeun!"
+        "Kos nyaman buat pulang setelah lembur panjang—karena tidur nyenyak itu hak setiap pekerja.” Gaskeun!
     )
 with colB:
     st.metric("Rating Rata-rata", f"{avg_rating(reviews_df)} / 5", render_stars(avg_rating(reviews_df)))
@@ -129,12 +129,12 @@ if page == "Beranda":
     with c1:
         st.markdown('<div class="room-card">', unsafe_allow_html=True)
         st.subheader("Lokasi 🔍")
-        st.write("Dekat kampus, minimarket, dan warteg legendaris. Jalan kaki = cardio gratis.")
+        st.write("Dekat masjid, minimarket, dan warteg legendaris. Jalan kaki = cardio gratis.")
         st.markdown('</div>', unsafe_allow_html=True)
     with c2:
         st.markdown('<div class="room-card">', unsafe_allow_html=True)
         st.subheader("Keamanan 🔐")
-        st.write("Akses kartu + CCTV. Kalau sendal ilang, itu karena sendalnya kece.")
+        st.write("Akses pintu gerbang dan kamar. Kalau sendal ilang, itu karena sendalnya kece.")
         st.markdown('</div>', unsafe_allow_html=True)
     with c3:
         st.markdown('<div class="room-card">', unsafe_allow_html=True)
@@ -186,7 +186,7 @@ elif page == "Ulasan & Rating":
     # Use a slider to choose star rating
     rating = st.slider("Seberapa puas kamu dengan kos ini?", min_value=1, max_value=5, value=5)
     nama = st.text_input("Nama panggilan (biar akrab):", value="Anon Kreatif")
-    komen = st.text_area("Tulis ulasan kamu (bebas tapi sopan ya):", height=120, placeholder="Wifi ngebut, AC adem, pemilik kos ramah banget!")
+    komen = st.text_area("Tulis ulasan kamu (bebas tapi sopan ya):", height=120, placeholder="Wifi ngebut, Cepat tanggap, pemilik kos ramah banget!")
     if st.button("Kirim Ulasan"):
         new_row = pd.DataFrame([{"nama": nama, "rating": rating, "komentar": komen}])
         if reviews_df is None or reviews_df.empty:
@@ -194,7 +194,7 @@ elif page == "Ulasan & Rating":
         else:
             reviews_df = pd.concat([reviews_df, new_row], ignore_index=True)
         persist_df(reviews_df, REVIEWS_CSV)
-        st.success("Makasih! Ulasanmu jadi bahan semangat kami 🫶")
+        st.success("Makasih! Ulasanmu jadi bahan semangat dan evaluasi kami 🫶")
     st.markdown("---")
 
     st.subheader(f"Semua Ulasan ({len(reviews_df) if reviews_df is not None else 0})")
@@ -251,4 +251,4 @@ elif page == "Booking Sekarang":
 
 # Footer
 st.markdown("---")
-st.caption("© 2025 Kos Pribadi. Dibuat dengan ❤️ + Streamlit. Estetis tapi fungsional.")
+st.caption("Jangan cuma baca, coba rasakan sendiri kenyamanannya. Booking sekarang,sebelum kehabisan kamar! dibuat dengan ❤️")
