@@ -7,7 +7,7 @@ import os
 # ---------------------------
 # Basic setup
 # ---------------------------
-st.set_page_config(page_title="Kos Pribadi - Lucu, Keren & Elegan", page_icon="🏡", layout="wide")
+st.set_page_config(page_title="Kos Pak Sudarto", page_icon="🏡", layout="wide")
 
 # Ensure data folder exists
 DATA_DIR = "data"
@@ -98,7 +98,7 @@ def persist_df(df: pd.DataFrame, path: str):
 # ---------------------------
 # Sidebar (Navigation)
 # ---------------------------
-st.sidebar.title("🏡 Kos Pribadi")
+st.sidebar.title("🏡 Kos Pak Sudarto")
 page = st.sidebar.radio("Menu", ["Beranda", "Kamar & Fasilitas", "Ulasan & Rating", "Booking Sekarang"])
 st.sidebar.markdown("---")
 st.sidebar.caption("Tip: Klik ⭐ di menu ulasan untuk kasih bintang.\n\nApp by Streamlit + Python")
