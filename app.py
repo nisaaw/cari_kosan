@@ -113,7 +113,7 @@ colA, colB = st.columns([1.2, 1])
 with colA:
     st.write(
         "Di sini, tidur nyenyak itu standar, wifi kencang itu wajib, dan tetangga asik itu bonus.\n"
-        "Kos nyaman buat pulang setelah lembur panjang—karena tidur nyenyak itu hak setiap pekerja.” Gaskeun!
+        Kos nyaman buat pulang setelah lembur panjang karena tidur nyenyak itu hak setiap pekerja. Gaskeun!"
     )
 with colB:
     st.metric("Rating Rata-rata", f"{avg_rating(reviews_df)} / 5", render_stars(avg_rating(reviews_df)))
